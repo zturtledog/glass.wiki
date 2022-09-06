@@ -17,6 +17,10 @@ as well as the external call:
 ```glass
 external_source.operation(paramenters)
 ```
+comments:
+```glass
+ ;this is a comment! yay!
+```
 
 # standard concepts
 ## about
