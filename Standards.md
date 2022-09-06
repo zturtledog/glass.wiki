@@ -22,16 +22,6 @@ comments:
  ;this is a comment! yay!
 ```
 
-# standard concepts
-## about
-## functions
-## varibles
-## arrays
-## objects
-## imports
-## functions
-## types 
-
 # api
 ## about
 ## importing
